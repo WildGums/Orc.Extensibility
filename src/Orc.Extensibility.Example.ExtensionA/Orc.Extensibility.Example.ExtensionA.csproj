@@ -29,7 +29,7 @@
     <PackageReference Include="Orc.Controls" Version="6.0.0" />
     <PackageReference Include="Orc.Search.Xaml" Version="6.0.0" PrivateAssets="all" />
     <PackageReference Include="Orchestra.Core" Version="8.1.2" />
-    <PackageReference Include="YamlDotNet" Version="18.1.0" PrivateAssets="all" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" PrivateAssets="all" />
   </ItemGroup>
 
   <ItemGroup>
